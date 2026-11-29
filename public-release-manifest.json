@@ -3120,8 +3120,8 @@
     },
     {
       "path": "packages/orchestrator/vitest.config.ts",
-      "bytes": 510,
-      "sha256": "8677afc0fc74852bb7a14aad6a05ae2fb3b1d94c9e723d3c305fd8b5041d292b"
+      "bytes": 924,
+      "sha256": "dc17347f91dff17045bd7b6ebffb7da041ee1523f1470540f331d823ff6816ae"
     },
     {
       "path": "packages/shared/package.json",

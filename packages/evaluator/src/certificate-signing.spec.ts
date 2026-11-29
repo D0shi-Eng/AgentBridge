@@ -99,7 +99,7 @@ describe("توقيع الشهادة — Ed25519 قياسي", () => {
     if (!signed.ok) return;
     expect(signed.value.signature?.keyId).toBe(material.keyId);
     expect(signed.value.signature?.policyVersion).toBe(CERTIFICATE_POLICY_VERSION);
-    const outcome = verifyCertificate(signed.value, { publicKey: material.publicKey });
+    const outcome = verifyCertificate(signed.value, { publicKey: material.publicKey, now: new Date("2026-08-24T00:00:00Z") });
     expect(outcome.valid).toBe(true);
   });
 

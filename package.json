@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "packageManager": "pnpm@11.22.0",
-  "description": "AgentBridge converts OpenAPI 3.x specifications into reviewable MCP servers with isolated security checks and verifiable evidence. | يحوّل AgentBridge مواصفات OpenAPI 3.x إلى خوادم MCP قابلة للمراجعة، مع فحوص أمنية معزولة وأدلة تحقق موثوقة.",
+  "description": "Self-hosted platform that turns OpenAPI 3.0/3.1 specifications into reviewable TypeScript MCP servers — with policy-driven tool design, sandboxed security checks, human review, and signed, evidence-backed certificates. | منصة ذاتية الاستضافة تحوّل مواصفات OpenAPI 3.0/3.1 إلى خوادم MCP بلغة TypeScript قابلة للمراجعة، مع فحوص أمنية معزولة ومراجعة بشرية وشهادات موقّعة مدعومة بالأدلة.",
   "repository": {
     "type": "git",
     "url": "https://github.com/D0shi-Eng/AgentBridge.git"
@@ -22,16 +22,17 @@
     "prepare-restricted-role": "node scripts/prepare-restricted-role.mjs"
   },
   "devDependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
-    "@types/node": "^22.10.0",
-    "eslint": "^9.17.0",
-    "prettier": "^3.4.2",
-    "tsx": "^4.19.2",
-    "typescript": "^5.7.2",
-    "typescript-eslint": "^8.67.0",
-    "vitest": "^2.1.8",
-    "zod": "^3.25.76",
-    "@vitest/coverage-v8": "^2.1.8"
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "^2.1.9",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^2.1.9",
+    "zod": "^4.6.7"
   },
+  "keywords": ["mcp", "model-context-protocol", "openapi", "code-generation", "ai-agents", "typescript", "security", "sandbox"],
   "license": "Apache-2.0"
 }

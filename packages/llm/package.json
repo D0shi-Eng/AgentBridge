@@ -15,14 +15,14 @@
   "dependencies": {
     "@agentbridge/shared": "workspace:*",
     "@anthropic-ai/sdk": "^0.122.0",
-    "openai": "^7.8.0",
-    "zod": "^3.25.76"
+    "openai": "^7.65.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@agentbridge/hardening": "workspace:*",
-    "@vitest/coverage-v8": "^2.1.8",
-    "typescript": "^5.7.2",
-    "vitest": "^2.1.8"
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
   },
   "license": "Apache-2.0"
 }

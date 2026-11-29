@@ -57,7 +57,7 @@ describe("run_security_suite", () => {
 
   it("مدخل زائد يرفض بالمخطط الصارم", async () => {
     const tool = createRunSecuritySuiteTool(sound);
-    const result = await tool.execute({ extra: 1 }, { tenantId: "t1" });
+    const result = await tool.execute({ extra: 1 } as never, { tenantId: "t1" });
     expect(result.ok).toBe(false);
   });
 });

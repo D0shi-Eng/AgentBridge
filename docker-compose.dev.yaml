@@ -1,14 +1,15 @@
 # بنية تحتية حية للتطوير المحلي فقط (S09) — ليست للإنتاج إطلاقاً
 # الاستخدام من جذر المستودع:
 #   docker compose -f docker-compose.dev.yaml up -d
-# المنافذ غير القياسية (5433/6380) عمداً حتى لا تتصادم مع أي خدمات محلية.
+# المنافذ غير القياسية (5433/6380) عمداً حتى لا تتصادم مع أي خدمات محلية،
+# ومربوطة على 127.0.0.1 حصراً حتى لا تُكشف كلمة مرور التطوير الافتراضية على الشبكة.
 services:
   postgres:
     # صورة pgvector الرسمية — امتداد vector مضمّن (تتطلبه هجرة memory_embeddings)
     image: pgvector/pgvector:pg17
     container_name: agentbridge-dev-postgres
     ports:
-      - "5433:5432"
+      - "127.0.0.1:5433:5432"
     environment:
       POSTGRES_USER: agentbridge
       POSTGRES_PASSWORD: agentbridge
@@ -25,7 +26,7 @@ services:
     image: redis:7-alpine
     container_name: agentbridge-dev-redis
     ports:
-      - "6380:6379"
+      - "127.0.0.1:6380:6379"
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
       interval: 5s

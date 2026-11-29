@@ -17,14 +17,14 @@
     "@agentbridge/llm": "workspace:*",
     "@agentbridge/memory": "workspace:*",
     "@agentbridge/shared": "workspace:*",
-    "zod": "^3.25.76"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@agentbridge/spec-parser": "workspace:*",
     "@agentbridge/analyzer": "workspace:*",
-    "@vitest/coverage-v8": "^2.1.8",
-    "typescript": "^5.7.2",
-    "vitest": "^2.1.8"
+    "@agentbridge/spec-parser": "workspace:*",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
   },
   "license": "Apache-2.0"
 }

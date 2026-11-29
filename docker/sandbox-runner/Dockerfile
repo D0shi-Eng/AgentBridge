@@ -10,8 +10,8 @@ RUN addgroup -S appgroup --gid 65532 && adduser -S appuser --uid 65532 -G appgro
 # deps الموثوقة — نسخ مثبتة بالضبط (لا lifecycle scripts ولا اختيار من المواصفة)
 RUN mkdir -p /opt/deps/node_modules/@agentbridge
 RUN npm install --prefix /opt/deps --ignore-scripts --no-audit --no-fund \
-      @modelcontextprotocol/sdk@1.30.0 \
-      zod@3.25.76 \
+      @modelcontextprotocol/sdk@1.32.2 \
+      zod@4.6.7 \
       tsx@4.19.2
 
 # distات موثوقة بنيت على المضيف من مصدر محدد البصمة (shared + hardening)

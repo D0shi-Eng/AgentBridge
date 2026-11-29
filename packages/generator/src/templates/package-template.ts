@@ -19,8 +19,8 @@ export function renderPackageJson(input: PackageTemplateInput): string {
       typecheck: "tsc --noEmit",
     },
     dependencies: {
-      "@modelcontextprotocol/sdk": "^1.30.0",
-      zod: "^3.25.76",
+      "@modelcontextprotocol/sdk": "^1.32.2",
+      zod: "^4.6.7",
     },
     devDependencies: {
       tsx: "^4.19.2",

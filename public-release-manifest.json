@@ -80,8 +80,8 @@
     },
     {
       "path": "apps/api/package.json",
-      "bytes": 1077,
-      "sha256": "5ee795b83d06db08cf9b7429577b21f0d25d7a0ff60c9e1b7b2c0e1ca5f15a45"
+      "bytes": 1076,
+      "sha256": "350418e72c8d5f7ac3ceda7451fa564a115002947f16e9dda7d778615c51cce1"
     },
     {
       "path": "apps/api/src/acceptance.spec.ts",
@@ -535,8 +535,8 @@
     },
     {
       "path": "apps/cli/package.json",
-      "bytes": 985,
-      "sha256": "b1bcd1d28368a808ebaf732481dbb882a9f1e2fc3003e52a376f08afb39800d5"
+      "bytes": 984,
+      "sha256": "4cebf5533d79777f3f6b337c4ad18dbeed092f65f6b41f6b4053a809d011d07c"
     },
     {
       "path": "apps/cli/src/main.ts",
@@ -610,8 +610,8 @@
     },
     {
       "path": "apps/dashboard/package.json",
-      "bytes": 830,
-      "sha256": "579bd58451fdce8527cac54dc2340fdca14a45a5c61d8a58a895e2bf3438da0c"
+      "bytes": 831,
+      "sha256": "6ff05d9e2a70356b7d594921337445fd87376375c21e39a94f1734b5996002d2"
     },
     {
       "path": "apps/dashboard/public/og.png",
@@ -1245,8 +1245,8 @@
     },
     {
       "path": "docker-compose.dev.yaml",
-      "bytes": 1201,
-      "sha256": "4f5a14090c302927101b7c90f825a8b9b9c78763193d235dbc0c496a74d27066"
+      "bytes": 1365,
+      "sha256": "cad289db0be79cf89f2533ab634f7db18051ad66cd2a3a8c4d8990b162b5fe5b"
     },
     {
       "path": "docker-compose.sandbox.yaml",
@@ -1260,8 +1260,8 @@
     },
     {
       "path": "docker/sandbox-runner/Dockerfile",
-      "bytes": 2104,
-      "sha256": "125fa9555c89e839cdf3a9609ea71cacc6b7df36a1be74848c785a620963bace"
+      "bytes": 2102,
+      "sha256": "dd6a9ee8ecedbb894f0bb568b0aeb97d6aeaa00f9407154caed0b8a08557c159"
     },
     {
       "path": "docker/sandbox-runner/runner.mjs",
@@ -1545,13 +1545,13 @@
     },
     {
       "path": "package.json",
-      "bytes": 1222,
-      "sha256": "1b4dfd606c2a1ef796efb44cafe2d5dabcb056c0fe1484bd0426af88d918d368"
+      "bytes": 1541,
+      "sha256": "f193c56e9f380c673dd3276404199a0f67db62611d192e163a1a92434b969825"
     },
     {
       "path": "packages/agents/package.json",
-      "bytes": 774,
-      "sha256": "9e03e2c184eb42d789bd5ae7d4a33a9a415e41cd0582eec39852531cec5c3b3f"
+      "bytes": 772,
+      "sha256": "17ac64ddb78dcec6b4d2d0f7b172646ef427e5e681e52ad63ba6d1b785a761d9"
     },
     {
       "path": "packages/agents/src/auditor-agent.spec.ts",
@@ -1690,8 +1690,8 @@
     },
     {
       "path": "packages/agents/src/tools/security-suite-tool.spec.ts",
-      "bytes": 2725,
-      "sha256": "b95ccf6d484e45925b843b2a46c3bdad21154d9c1dce8a542d81415f559722a7"
+      "bytes": 2734,
+      "sha256": "52fad37ee6397c0074921112fa48af0809bbd17c108259e89f95d226f1d0db9c"
     },
     {
       "path": "packages/agents/src/tools/security-suite-tool.ts",
@@ -1736,7 +1736,7 @@
     {
       "path": "packages/analyzer/package.json",
       "bytes": 578,
-      "sha256": "938f0e93c36ea1e86fc7bf085b4204452e7aea5334babc13c407dfa3efea012b"
+      "sha256": "aea2b9c9004e6ebed08796c1a681255647fe4da623c3ba11f64cac8cc8685d11"
     },
     {
       "path": "packages/analyzer/src/analyze-spec.spec.ts",
@@ -1805,8 +1805,8 @@
     },
     {
       "path": "packages/evaluator/package.json",
-      "bytes": 587,
-      "sha256": "6b3a629839ff637afe3aeb5be67b4aad4d6bc83e3b3092cde79e4dc9842f1564"
+      "bytes": 585,
+      "sha256": "9159b1cfebb5d6d036abea8a1e6d295d99667c3cfaac46c6258b24fbcb2f3a54"
     },
     {
       "path": "packages/evaluator/src/badge.spec.ts",
@@ -1825,8 +1825,8 @@
     },
     {
       "path": "packages/evaluator/src/certificate-signing.spec.ts",
-      "bytes": 8813,
-      "sha256": "88226eee908f61aebb613a1e3b3bd7894797826e99d7f9af46f13cbd13860688"
+      "bytes": 8852,
+      "sha256": "2ec2ccf9ea89e2976c79a903cc9c75e614302b792a0666cd76bbb27134954651"
     },
     {
       "path": "packages/evaluator/src/certificate-signing.ts",
@@ -1875,8 +1875,8 @@
     },
     {
       "path": "packages/generator/package.json",
-      "bytes": 808,
-      "sha256": "2ccd76f0e7deb03d4a2c9a9a6817612eda635911d910158fadec5ff3213ca123"
+      "bytes": 806,
+      "sha256": "0ada238dc4cee212543feb44b9edea2971dab63016bfc1136e9fb84a1107a0e9"
     },
     {
       "path": "packages/generator/src/emitter-fixture.ts",
@@ -1960,8 +1960,8 @@
     },
     {
       "path": "packages/generator/src/templates/package-template.ts",
-      "bytes": 854,
-      "sha256": "2e3c468bc6104a972979a03ac83952eb376c1df152624594306d2d06ab4e1bb7"
+      "bytes": 852,
+      "sha256": "005bb51c330878f0cca0e91ed75bab6a3024510febc04953eb2297e540e48926"
     },
     {
       "path": "packages/generator/src/templates/readme-template.ts",
@@ -2035,8 +2035,8 @@
     },
     {
       "path": "packages/hardening/package.json",
-      "bytes": 923,
-      "sha256": "c4bdb7c763b2e8604a457ae162d85d3ad8adb6e9db1dad30729cb02937c75060"
+      "bytes": 922,
+      "sha256": "4a1526f471f635ec142355beac4ccfb55b8a852edd34cb82515d7c0ed430a100"
     },
     {
       "path": "packages/hardening/src/ast-scope-checker.spec.ts",
@@ -2160,8 +2160,8 @@
     },
     {
       "path": "packages/infra/package.json",
-      "bytes": 750,
-      "sha256": "62ac188f513935a03af1abbf524c30f68cb8410eec1c66b62d80ce9c9a02c4a4"
+      "bytes": 748,
+      "sha256": "6601ba3ef0ceed02cf9549c87eb1577fc8b830f783c70f64b4e5364cd20db584"
     },
     {
       "path": "packages/infra/prisma/migrations/20260825135637_init/migration.sql",
@@ -2725,8 +2725,8 @@
     },
     {
       "path": "packages/llm/package.json",
-      "bytes": 658,
-      "sha256": "fcc0fd8f38dfbe2e8d22aec17d0afa4dd0cafd34cb93b1bd9ebd5b1e4818617b"
+      "bytes": 657,
+      "sha256": "d017c23ece22f2363f3a291c3265867ad7ac5c6e2c2d21c54bbf934ddabddb59"
     },
     {
       "path": "packages/llm/src/anthropic-provider.spec.ts",
@@ -2835,8 +2835,8 @@
     },
     {
       "path": "packages/memory/package.json",
-      "bytes": 584,
-      "sha256": "25cdb4483f95061d43e2f57fe373b826e1ef3cbf53680d6f8221e477b7510487"
+      "bytes": 582,
+      "sha256": "c7c15ac12a8cbc4893aafeded0e93561d64030fee818e89e0cc88f2644504cd7"
     },
     {
       "path": "packages/memory/src/auth-contracts.ts",
@@ -2955,8 +2955,8 @@
     },
     {
       "path": "packages/orchestrator/package.json",
-      "bytes": 904,
-      "sha256": "f71ea8fafb2d86a76e6de65f17e122d320ecc76f132f52735d6015573800bf6a"
+      "bytes": 902,
+      "sha256": "677d822393a2682d7f7f3671db7025c7231f7bd8d6c288a17103919d8ce6a70d"
     },
     {
       "path": "packages/orchestrator/src/context-store.spec.ts",
@@ -2965,8 +2965,8 @@
     },
     {
       "path": "packages/orchestrator/src/context-store.ts",
-      "bytes": 12400,
-      "sha256": "d61a5270c7b0cc9cc05d2ced77a99d5a2e5eb4d08cec012f48868831f7e1f5b8"
+      "bytes": 12407,
+      "sha256": "18f30e751a7f365617cd478f2ef91a2164c12f8c7b010a3bb289d0cc56382531"
     },
     {
       "path": "packages/orchestrator/src/contracts.ts",
@@ -3120,13 +3120,13 @@
     },
     {
       "path": "packages/orchestrator/vitest.config.ts",
-      "bytes": 510,
-      "sha256": "8677afc0fc74852bb7a14aad6a05ae2fb3b1d94c9e723d3c305fd8b5041d292b"
+      "bytes": 924,
+      "sha256": "dc17347f91dff17045bd7b6ebffb7da041ee1523f1470540f331d823ff6816ae"
     },
     {
       "path": "packages/shared/package.json",
-      "bytes": 459,
-      "sha256": "fe6bfd5a6859145801edb66e84f17ab95620e8b6b6cca355f814d2b2bf43bc94"
+      "bytes": 458,
+      "sha256": "3158facf5d50489941509a49b0ab38d352623ba8bc0a0f621a1ad2d672528149"
     },
     {
       "path": "packages/shared/src/core.spec.ts",
@@ -3206,7 +3206,7 @@
     {
       "path": "packages/spec-parser/package.json",
       "bytes": 556,
-      "sha256": "7d38a9139bebe4789a1c72befa87257ac96b79d79ce2825bd91584f4cf55d62f"
+      "sha256": "825bc9af2610cdb16ccd327edf8a4a385e2b52fd22a128d916c60ed5daa246a5"
     },
     {
       "path": "packages/spec-parser/src/errors.ts",
@@ -3290,13 +3290,13 @@
     },
     {
       "path": "pnpm-lock.yaml",
-      "bytes": 179693,
-      "sha256": "d3b476c3c0e63361e2e097ca2f6e3178e7d16454176f4cc435a7217a178d2395"
+      "bytes": 180440,
+      "sha256": "68b01bc071198f7f4cbd6464f0c379366adb3e5540ab8010702584b647798ebe"
     },
     {
       "path": "pnpm-workspace.yaml",
-      "bytes": 1157,
-      "sha256": "81ec5ee5367f4d84bd9c08f11b44a4f2c714300f3281e167701394aaa292a316"
+      "bytes": 1458,
+      "sha256": "124684a2c4987691f9c5f1095813d487b1f002e31f8a32ce24c97392502b26d2"
     },
     {
       "path": "scripts/assign-database-owner.mjs",
@@ -3416,7 +3416,7 @@
     {
       "path": "tests/e2e/package.json",
       "bytes": 717,
-      "sha256": "95f6f9168319acb291f77191992c0e4bf1347e042dcdcd6a5917ed4667760a24"
+      "sha256": "2f2177e7242b4f012431c43367e3745769ba8d09c2f15ce4a9c6b6acfc774e1d"
     },
     {
       "path": "tests/e2e/performance-live.spec.ts",

@@ -93,7 +93,7 @@ const SnapshotShape = z.object({
   runId: z.string().min(1),
   tenantId: z.string().min(1),
   createdAt: z.string(),
-  statuses: z.record(z.enum(StageIds), StageStatus),
+  statuses: z.partialRecord(z.enum(StageIds), StageStatus),
   repairCyclesUsed: z.number().int().nonnegative(),
   data: z.record(z.string(), z.unknown()),
 });
